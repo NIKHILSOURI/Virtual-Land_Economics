@@ -1,0 +1,18 @@
+venv/
+__pycache__/
+*.pyc
+~$*
+
+# failed API probes (error messages only)
+data/raw/mana_cc_test.json
+data/raw/mana_usd_raw.json
+
+# local working notes and superseded drafts
+/###/
+/submission/
+/Fake_Land_Real_Rules_BAI2026_final.*
+paper/*.md
+paper/ieee/*.docx
+paper/ieee/*.pdf
+paper/ieee/*.xlsx
+results/RESULTS_SUMMARY.md

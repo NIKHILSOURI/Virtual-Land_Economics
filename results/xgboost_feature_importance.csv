@@ -1,0 +1,10 @@
+feature,importance
+trend_pre_peak,0.53027993
+trend_post_peak,0.25320238
+district_owned,0.0858315
+log_dist_to_road,0.05104719
+is_estate,0.024389822
+log_dist_to_center,0.023240078
+log_dist_to_plaza,0.014058209
+estate_size,0.010864527
+hist_sale_count,0.0070864186

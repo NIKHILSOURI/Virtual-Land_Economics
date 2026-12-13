@@ -1,0 +1,10 @@
+model,morans_i,p_value,z_score,n,interpretation
+OLS (train),0.27537559059127376,0.001,58.53040907548806,10189,significant clustering
+SAR (train),0.13824191940473468,0.001,30.302057238944432,10189,significant clustering
+XGBoost (train),0.16901947978962875,0.001,37.63922080089643,10189,significant clustering
+GNN (train),0.19035860596368512,0.001,42.14049914939629,10189,significant clustering
+OLS (test),0.1379307077862011,0.001,10.742255300979695,1268,significant clustering
+SAR (test),0.31485288796364125,0.001,23.977435249449247,1268,significant clustering
+XGBoost (test),0.38590485963042426,0.001,29.34543472124828,1268,significant clustering
+GNN (test),0.45061517674330004,0.001,36.22341060594005,1268,significant clustering
+"Raw log(price) (train, no model)",0.3840447201552213,0.001,81.80629931813384,10189,significant clustering
